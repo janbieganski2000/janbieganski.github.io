@@ -1,2 +1,2 @@
-# anbieganski.github.io
+# janbieganski.github.io
 Osobista strona internetowa
